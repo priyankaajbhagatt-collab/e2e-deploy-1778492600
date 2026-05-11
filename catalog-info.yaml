@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: e2e-deploy-1778492600
+  description: End-to-end deploy verification: confirms render-deploy step produces working K8s manifests
+  annotations:
+    github.com/project-slug: priyankaajbhagatt-collab/e2e-deploy-1778492600
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - java
+    - spring-boot
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:guest
+  system: devex-scaffolder

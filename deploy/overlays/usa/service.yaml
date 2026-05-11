@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: e2e-deploy-1778492600
+  labels:
+    app: e2e-deploy-1778492600
+    market: usa
+    managed-by: backstage-scaffolder
+spec:
+  selector:
+    app: e2e-deploy-1778492600
+  ports:
+    - name: http
+      port: 80
+      targetPort: 8080
+  type: ClusterIP
